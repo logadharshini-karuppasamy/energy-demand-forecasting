@@ -25,7 +25,7 @@ Models were evaluated using:
 ## Results
 The **Quadratic Model** provided the best fit, capturing non-linear patterns effectively and producing the most accurate short-term forecasts.
 
-## 🔮 Forecasting
+## Forecasting
 Using the selected model, energy demand was predicted for the next 15 minutes.
 
 ## Tools & Technologies
